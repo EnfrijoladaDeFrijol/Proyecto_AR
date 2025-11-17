@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<QCARConfig>
+  <Tracking>
+    <ImageTarget name="voz" size="1.000000 1.000000" />
+    <ImageTarget name="violin" size="1.000000 1.000000" />
+    <ImageTarget name="piano" size="1.000000 1.000000" />
+    <ImageTarget name="guitarra" size="1.000000 1.000000" />
+    <ImageTarget name="bateria" size="1.000000 1.000000" />
+    <ImageTarget name="bajo" size="1.000000 1.000000" />
+  </Tracking>
+</QCARConfig>
