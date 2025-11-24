@@ -5,9 +5,9 @@ EditorBuildSettings:
   m_ObjectHideFlags: 0
   serializedVersion: 2
   m_Scenes:
-  - enabled: 1
-    path: Assets/SamplesResources/Scenes/0-Main.unity
-    guid: a09cb257d566c489595b16ab37547666
+  - enabled: 0
+    path: Assets/Scenes/Instrumentos.unity
+    guid: 46dba63f7648d894aa12fcb708f88a59
   m_configObjects:
     com.unity.xr.management.loader_settings: {fileID: 11400000, guid: 62aedf5123a45574fb1c38607c7e0266,
       type: 2}
